@@ -1,0 +1,1 @@
+Go to [simpleshop.usefulwebapps.com](simpleshop.usefulwebapps.com) to start making your shop. When you get to the website it will ask for your shop name. Your shop name is used for printing receipts. After entering your shop name you are ready to [Create an Inventory](example.com).
