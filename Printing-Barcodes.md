@@ -3,7 +3,7 @@ Simple Online Store supports printing barcodes for your items.
 ### Add an item to print
 To add an item's barcode to print click the **+** button under the `Add to print` column. You can add an item multiple times.
 
-### Remove an item to print
+### Remove an item from print
 To remove an item's barcode to print click the **-** button under the `Remove from print` column. You can remove an item multiple times.
 
 ### Print the barcodes
