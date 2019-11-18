@@ -1,3 +1,4 @@
+* [Home](https://github.com/anbcodes/simpleonlinestore/wiki)
 * [Getting Started](./Getting-Started)
 * [Creating an Inventory](./Creating-an-Inventory)
   * [Adding an Item](./Creating-an-Inventory#Adding-an-Item)
